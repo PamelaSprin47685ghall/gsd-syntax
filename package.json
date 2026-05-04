@@ -1,6 +1,6 @@
 {
   "name": "gsd-syntax",
-  "version": "0.1.0",
+  "version": "5.1.0",
   "description": "Lightweight tree-sitter syntax checker for pi/GSD — checks syntax after write/edit and returns errors. No LSP, no formatting, no bloat.",
   "type": "module",
   "main": "./index.js",

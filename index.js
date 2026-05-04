@@ -1,5 +1,9 @@
 import { readFile } from "node:fs/promises"
+import { resolve } from "node:path"
+import { ensureBundledExtensionPath } from "./src/self-injection.js"
 import { checkSyntax } from "./src/checker.js"
+
+ensureBundledExtensionPath(import.meta.url)
 
 export default function (pi) {
   pi.on("tool_result", async (event, ctx) => {
@@ -9,7 +13,7 @@ export default function (pi) {
     const rawPath = input?.path
     if (!rawPath || typeof rawPath !== "string") return
 
-    const filePath = rawPath.startsWith("/") ? rawPath : `${ctx.cwd}/${rawPath}`
+    const filePath = resolve(ctx.cwd, rawPath)
 
     let fileContent
     try {
