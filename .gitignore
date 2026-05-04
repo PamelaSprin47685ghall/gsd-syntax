@@ -1,0 +1,11 @@
+node_modules/
+.gsd/
+.pi/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.env
+.env.*
+!.env.example

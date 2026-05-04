@@ -1,0 +1,29 @@
+{
+  "name": "gsd-syntax",
+  "version": "0.1.0",
+  "description": "Lightweight tree-sitter syntax checker for pi/GSD — checks syntax after write/edit and returns errors. No LSP, no formatting, no bloat.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": "./index.js",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "pi-package",
+    "gsd-extension",
+    "syntax",
+    "tree-sitter",
+    "linter"
+  ],
+  "gsd": {
+    "extension": true
+  },
+  "pi": {
+    "extensions": [
+      "./index.js"
+    ]
+  },
+  "dependencies": {
+    "@kreuzberg/tree-sitter-language-pack": "^1.6.2"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "syntax",
+  "name": "Syntax",
+  "version": "0.1.0",
+  "description": "Lightweight tree-sitter syntax checker — checks syntax after write/edit and returns errors inline.",
+  "tier": "community",
+  "requires": {
+    "platform": ">=2.29.0"
+  },
+  "provides": {
+    "hooks": ["tool_result"]
+  }
+}
